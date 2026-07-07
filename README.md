@@ -1,4 +1,4 @@
-
+# Student Project — RƏSMİ Git/GitHub/GitLab Kursu
 Git/GitHub/GitLab kursunda istifadə olunan nümunə tələbə layihəsidir.
 
 
